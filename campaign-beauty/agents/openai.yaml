@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beauty on Skin"
+  short_description: "Match pigment, real skin and packaging across portraits"
+  default_prompt: "Use $campaign-beauty. תכנן סדרת ביוטי שמחברת בין גוון המוצר, המריחה והתוצאה."

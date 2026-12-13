@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fragrance on Set"
+  short_description: "Stage a signature bottle, light and gesture in motion"
+  default_prompt: "Use $campaign-fragrance. תכנן סדרת בושם אופנתית עם בקבוק זהה, תאורת ערב ומחוות שונות."

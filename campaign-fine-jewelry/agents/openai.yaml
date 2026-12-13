@@ -1,0 +1,4 @@
+interface:
+  display_name: "High Jewelry"
+  short_description: "Direct emeralds, diamonds and believable metal on skin"
+  default_prompt: "Use $campaign-fine-jewelry. ביים פריימים של ברקת ויהלומים וודא שהשיבוץ והפרופורציות נשמרים."

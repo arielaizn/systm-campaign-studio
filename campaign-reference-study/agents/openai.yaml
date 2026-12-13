@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campaign Reference Study"
+  short_description: "Read the light, casting and rhythm of a reference set"
+  default_prompt: "Use $campaign-reference-study. נתח את הרפרנסים שלי והפק הוראות צילום מעשיות לסדרה חדשה."

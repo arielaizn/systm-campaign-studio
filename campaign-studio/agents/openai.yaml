@@ -1,0 +1,4 @@
+interface:
+  display_name: "SYSTM · Campaign Studio"
+  short_description: "Direct a consistent campaign from references to delivery"
+  default_prompt: "Use $campaign-studio to direct a series from my reference photos through visual review, upscaling and delivery."

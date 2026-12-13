@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nano Banana Production"
+  short_description: "Run and verify image takes through Antigravity CLI"
+  default_prompt: "Use $campaign-nano-production. הפק תמונת מבחן ב־Nano Banana 3 דרך Antigravity CLI ושמור נתוני אימות."

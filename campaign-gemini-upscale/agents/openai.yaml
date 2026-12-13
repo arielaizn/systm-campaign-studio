@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campaign Studio · Gemini 2K to 8K"
+  short_description: "Review 2K campaign images before a verified 8K upscale"
+  default_prompt: "Use $campaign-gemini-upscale to create, review and selectively upscale a consistent series through Google AI Studio."

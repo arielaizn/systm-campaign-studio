@@ -1,0 +1,134 @@
+{
+  "series": "VESSA",
+  "anchor": "master.jpg",
+  "look": {
+    "identity": "Use the same adult model as the supplied portrait. Match the face, proportions, eyebrows, eyes, complexion and natural expression lines. Make one original vertical 3:4 campaign photograph, no overlaid graphics, watermark or border.",
+    "hair": "Long dark chestnut hair worn down with a center part, tucked behind her left ear only.",
+    "makeup": "Faint freckles, champagne inner corner, sheer rose lips, high cool pink cream blush feathering into natural skin.",
+    "wardrobe": "Ivory silk halter dress, glossy pink almond nails, no jewelry.",
+    "product": "When visible match the same short petal pink blush barrel, reflective silver sleeve and raspberry cream dome. One lengthwise white VESSA name in sans serif capitals on the front.",
+    "light": "Warm skin in a luminous white studio. Broad octabox high left, lower white bounce and negative fill at the sides."
+  },
+  "shots": [
+    {
+      "id": "01",
+      "frame": "Rose water · One vertical photograph.",
+      "action": "A close portrait angled down very slightly. The open blush stick stands upright beside her jaw on the left of frame. Delicate fingers hold below the lettering. Her lips part a fraction. Both cheek color and the stick catch light.",
+      "focus": "Focus on eye geometry, product proportions, believable contact and natural skin detail."
+    },
+    {
+      "id": "02",
+      "frame": "First touch · One vertical photograph.",
+      "action": "An application close-up from just through hairline to neck. She inclines her head on a diagonal toward viewer left and glances high left just off lens with a hint of a smile. From frame RIGHT her hand holds the stick almost horizontally so that the rounded blush lightly touches her high cheek, with a small creamy stamp of deeper rose appearing behind it. Fingers at the far end gripping the base leave lettering clear. One hand only. Reflected light under her brow. Leave the opposite cheek unobstructed. 105 mm f/11.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "03",
+      "frame": "Ripple · One vertical photograph.",
+      "action": "Her chin floating just above the back of her relaxed hand that crosses the bottom of the frame from the left, bare forearm. The gaze follows a glint toward the top right corner. A shallow mischievous smile lifts one cheek. Hair falling down on either side. High tight crop, the face at an angle, soft white corners behind. Gloss and extraordinarily dimensional flushed cheeks heroed in delicate open shade. Tiny reflected highlight on upper lip. Portrait macro f/9.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "04",
+      "frame": "Between takes · One vertical photograph.",
+      "action": "An expressive seated fashion portrait down to mid thigh with full crown and air around her. Her long brunette hair stirs gently behind her, arms looped loosely around one raised knee, seated on an ivory block. Her ivory silk halter dress drapes to below knee. Looking straight into camera over a lifted bare shoulder, caught in an honest half-smile under glowing pink cheekbones. Warm white cyclorama, graceful asymmetry, spacious, soft daylight falloff, 70 mm.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "05",
+      "frame": "High note · One vertical photograph.",
+      "action": "Slightly low camera, her head tilted back in a moment of delight, both eyes shut, lips apart laughing, bunched high cheeks flushing pink. She holds the open blush upright below her chin like a tiny microphone, fingers on the base. Keep a centimeter of light between product and face. Bright impulsive feeling with a tiny breeze, wisps of moving hair halo her collar. 85 mm chest-up campaign still with a trace of direct flash filling her shadow.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "06",
+      "frame": "Skin study · One vertical photograph.",
+      "action": "An extreme editorial detail of half her face. Crop down through the bridge of her nose. Include one eye, a luminous flushed cheek, top of lip gloss and wisps of hair beyond temple. A fresh, single, short pill-shaped wet swatch of the same raspberry cream high across the cheek with a real ridge on its trailing edge, surrounded by a softer blended halo of rose. Eye looking off to the side. Individual brushed lashes and extraordinary fine skin fidelity on macro 120 mm. No hands.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "07",
+      "frame": "Peach · One vertical photograph.",
+      "action": "A candid photograph with a small fluffy apricot toy poodle held comfortably against her left shoulder, the dog's curly head nudging the bottom of her raised cheek. She wrinkles her nose with a bright genuine smile, eyes looking off right. Frame from top of head to upper chest. The dog's curls and nose next to her cheek away from her mouth. Match tactile sheen on her cheek, no wardrobe for dog, no visible hands. White and apricot, fresh 80 mm fashion still.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "08",
+      "frame": "The offering · One vertical photograph.",
+      "action": "Bold foreshortened product-first beauty ad. The model extends one arm forward to hold the upright stick between fingers and thumb quite close to the camera, sharply focused on bright lacquer, chrome detail and the tip of blush. Her recognizable laughing eyes in slightly shallower focus just beyond on viewer left. Her face is angled at three quarters. A wing of ivory fabric across the lower frame. Nails touch base only and real thumb is behind. 55 mm f/11. A tactile image with a crisp shadow.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "09",
+      "frame": "Warm hands · One vertical photograph.",
+      "action": "Close portrait, eyes gently closed, head tilted a little toward the camera with barely parted rosewood lips. One index fingertip softly taps pigment into the high point of the cheek, producing a believable slight flattening of skin and rosy reflection on nail. Natural lashes silhouetted against peach-toned lids. One hand only, dancing light on lid and corner of mouth. 100 mm macro. No smudges.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "10",
+      "frame": "Eye level · One vertical photograph.",
+      "action": "Model reclines with her temple resting on her bare folded forearms on a satin blush pink studio counter, looking sideways just past the open blush stick standing upright on the table, product left, her full horizontal face offset right. The tube is lit with a soft strip and small dark line on chrome, an extremely short contact shadow at its base, her reflection just a whisper on the satin. Eye and letters critically sharp. 90mm at tabletop height.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "11",
+      "frame": "The blush map · One vertical photograph.",
+      "action": "An assertive, clean, true profile toward viewer LEFT, nose pointing strictly to the LEFT of the picture and the exposed ear at frame RIGHT, eyes open and lifted a little, mouth closed. The temple, lashes, ear and upper cheekbone in sharp relief against milky white, the flush feathered seamlessly across the high arch of her cheek. Hair sleek from the center part over the far shoulder, clear ear exactly as in reference. Tiny wisps. Head and neck perfectly framed with space in front of nose and no hands. 105 mm, broad luminous cheek reflection.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "12",
+      "frame": "Kiss and tell · One vertical photograph.",
+      "action": "New, bold color-study beauty photograph. A dramatic crop between the base of her nose and the top of her sternum. The top edge cuts through the nose, excluding the eyes and brows entirely. Her glossy smiling mouth reveals a few upper teeth. She holds a single open VESSA stick running horizontally just below her chin, BASE to the LEFT and berry TIP to the RIGHT. Product lettering reads horizontally from left to right. The stick is suspended in a neat grip at the far left end, pink nails, tip not touching the lips. An elegant reflection separates the chrome from the pale milky ground. Same shade, same lip line, same hair running down at both edges of frame. Exquisite 120mm close macro of the different finishes.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "13",
+      "frame": "Swimming in light · One vertical photograph.",
+      "action": "Direct overhead photograph of the model lying fully dressed on a luminous warm-white studio floor, long center-parted chestnut hair flowing softly away from her face like rays. Face off center, head at a small angle, shoulders frame the lower edge. One relaxed forearm extends out near the top edge. A narrow, pale moving ripple of reflected sunlight travels over her forehead above her eyes like a fleeting pool caustic, but her skin is dry and luminous. Direct gaze, beautifully calm. 80mm.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "14",
+      "frame": "The test · One vertical photograph.",
+      "action": "A distinctly different editorial look at color fidelity. In front of her gently smiling face the model holds the back of her left hand close to her cheek and parallel to it, a single short, buttery, raspberry pink cream-blush swatch on the back of the hand. The same blush is blended on her cheek. Her other hand holds the matching stick just under the swatch with a small space between. Tight portrait. Face and hands on the same plane, nails elegant and all digits believable. Keep her eyes and mouth free. 100 mm f/13.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "15",
+      "frame": "Against the wind · One vertical photograph.",
+      "action": "Waist-up portrait in motion. She has just spun halfway back to camera, so her immaculate center-parted hair swings across the white field to one side. One thin strand crosses her lower cheek, never the eyes. A half-hidden smile and a brilliantly lit pink cheek over an ivory silk shoulder. Looking into the lens. Daylight flash freezes the hair, even luminous corners. Arms out. Dynamic composition with room on the left.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "16",
+      "frame": "At the mirror · One vertical photograph.",
+      "action": "Side-on view at a vanity. A slim white mirror edge close to the left of frame separates the soft back of her brunette head in the left margin from a single, large, sharp three-quarter reflection. In reflection she is studying her cheek, holding the open product with its BLANK reverse toward mirror near the ear, no lettering visible from this orientation. Reflected face is the image. Only one face, one tube, one hand. White reflected softbox in iris. Soft, inquisitive and entirely unposed. 90mm.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "17",
+      "frame": "A secret · One vertical photograph.",
+      "action": "An exquisite real moment with the same tiny curly apricot toy poodle. Dog must be on viewer LEFT of the frame and model on viewer RIGHT. Their noses nearly touch, as she tips her face downward, eyes shut, smiling softly. Model's nose points LEFT and she bares her left ear on viewer RIGHT only like the master. Hair with a perfect center part, flows loose behind her shoulder, same ivory halter and vivid rose cheek. Let the head of the little apricot poodle fill only the bottom left quarter. The puppy looks up inquisitively, closed mouth, no collar. No hands. Frame full crown, shoulder and white space. Bright, weightless, a quiet gesture. 85 mm.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "18",
+      "frame": "Cherry wink · One vertical photograph.",
+      "action": "Straight-on high energy photograph. She raises the VESSA stick vertically beside her right temple just outside her hairline, winks one eye, the other eye meeting the lens, mouth in a lopsided open smile. Her bent wrist creates a graphic line, and the hand is seen from the back naturally curling around the product base. Lower third of her image is ivory silk. Close direct bounced flash, clean whites, crystal detail in iris. 80 mm. Keep the whole product inside frame.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    },
+    {
+      "id": "19",
+      "frame": "Flush · One vertical photograph.",
+      "action": "Precise landscape of the face inside the vertical frame. Super tight, fully symmetrical straight-on shot from mid forehead to just beneath the lower lip. Both eyes looking right, head still. No hands. Tiny natural freckles along the bridge of the nose, fluffy individual lash tips, pink cream blush arcing outward from both high cheeks, hydrated lips. A tiny loose strand traverses the side of her temple. Honest luminous beauty macro at f/16, no added pigment.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep all packaging and text out of this exposure."
+    },
+    {
+      "id": "20",
+      "frame": "Last dab · One vertical photograph.",
+      "action": "Closing campaign portrait from the sternum up. She leans in with her elbows on a glossy white tabletop. The blush stands tall at the center foreground on the tabletop, clear silhouette below her chin, fingertips resting lightly either side without touching it. Leave a gap between the dome and her chin. A curtain of hair frames the cheek on viewer left. Keep visible the bare ear on viewer right with wavy lengths behind the shoulder, the same ivory halter. Head turned just off axis, calm, unmistakable eye contact, a small knowing smile. Crisp barrel letters, luminous complexion and controlled reflection beneath the stick. 85 mm f/11.",
+      "focus": "Check the tucked side, blush edge and light on the skin. Keep VESSA readable where the front is visible."
+    }
+  ]
+}

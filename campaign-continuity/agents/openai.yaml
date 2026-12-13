@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campaign Continuity"
+  short_description: "Keep one model, hairstyle and look across a campaign"
+  default_prompt: "Use $campaign-continuity. בנה סדרת קמפיין בת 20 פריימים עם אותו לוק, ובדוק את הרצף לפני מסירה."

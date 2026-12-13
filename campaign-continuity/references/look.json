@@ -1,0 +1,16 @@
+{
+  "series": "Studio Rose",
+  "anchor": "master.jpg",
+  "look": {
+    "identity": "Preserve the adult model's exact features, complexion, proportions and natural expression lines.",
+    "hair": "Long chestnut hair worn down, center part, tucked behind her left ear only.",
+    "makeup": "Cool rose on high cheeks, sheer pink balm, full brushed brows.",
+    "wardrobe": "Ivory silk halter dress, no jewelry, nude almond nails.",
+    "product": "One petal-pink cylindrical cream stick with a silver sleeve and rounded berry tip. White VESSA lettering lengthwise only when its face is visible.",
+    "light": "Milk white studio. Large soft key high left, neutral lower bounce, flagged sides."
+  },
+  "shots": [
+    {"id":"01","frame":"Tight frontal portrait, 3:4 vertical.","action":"She holds the upright stick beside her jaw, two fingers below the lettering.","focus":"Match the cheek hue to the stick. Eye and lettering share a focus plane."},
+    {"id":"02","frame":"Three-quarter view, crop at neck, 3:4 vertical.","action":"The berry dome touches the outer cheek. Eyes follow an unseen mirror.","focus":"Show the new short trace beside the contact point. The fingers must clear the name."}
+  ]
+}

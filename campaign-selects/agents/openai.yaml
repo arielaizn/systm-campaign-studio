@@ -1,0 +1,4 @@
+interface:
+  display_name: "Campaign Selects"
+  short_description: "Review continuity, technical quality and final choices"
+  default_prompt: "Use $campaign-selects. בדוק את כל התמונות מול תמונת הבסיס ואסוף את הבחירה הסופית."

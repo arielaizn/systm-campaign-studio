@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+run/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+*.log
+*.jsonl
+*.zip
+*.pending

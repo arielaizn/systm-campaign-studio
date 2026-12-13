@@ -1,0 +1,134 @@
+{
+  "series": "LUNEOR",
+  "anchor": "master.jpg",
+  "look": {
+    "identity": "Use the same adult model as the supplied portrait. Match the face, proportions, eyebrows, eyes, complexion and natural expression lines. Make one original vertical 3:4 campaign photograph, no overlaid graphics, watermark or border.",
+    "hair": "Sleek brunette center part, swept behind both ears into the same low chignon.",
+    "makeup": "Subtle freckles, warm peach skin, brushed brows, sheer nude rose balm.",
+    "wardrobe": "Ivory silk with one wide panel on her left shoulder, right shoulder bare. Short natural pink manicure, no necklace.",
+    "product": "Paired upright emerald-cut green emerald studs with clipped corners, a single tight halo of round white diamonds and four platinum claws. One matching ring on the left ring finger only, with a slim diamond-set platinum band. Same size, setting, stone count and placement whenever visible.",
+    "light": "Warm bone studio, high flagged sunlight, reflected ivory fill. Reflect hard white glints off the diamond facets and long dark steps inside the emerald."
+  },
+  "shots": [
+    {
+      "id": "01",
+      "frame": "Both stones · One vertical photograph.",
+      "action": "A close three-quarter portrait, her eyes level with the lens. Her left hand just touches the contour under the jaw with fingers apart. The emerald ring and nearest stud are both clearly visible and share the iris plane.",
+      "focus": "Focus on eye geometry, product proportions, believable contact and natural skin detail."
+    },
+    {
+      "id": "02",
+      "frame": "Profile · One vertical photograph.",
+      "action": "Strict luminous profile. She faces right, chin tipped upward and eyelids closed, earring at center. Crop through the top of her head to the base of her neck, show the sweep into the low chignon. Cast an angular sun stripe across her temple, ear and cheekbone, soft shadow on forehead. No hands visible. The little shadow from the earring describes its height off the skin. 120 mm macro.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "03",
+      "frame": "Silence · One vertical photograph.",
+      "action": "Precisely frontal beauty close-up, centered hair part and ears, both matched earrings equally visible. A poised, intent direct gaze with lowered chin. Her left hand approaches from below, back toward camera. Tip of her index finger beside the corner of her mouth and ring facing us just below her lips. Keep fingers loose and lips unobstructed. Hold earring, ring and pupils sharp. 105 mm f/13.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "04",
+      "frame": "A shaft of sun · One vertical photograph.",
+      "action": "A pulled-back seated fashion portrait to mid-thigh on an angular limestone plinth. Her dress drapes in ivory folds. She leans forward lightly with her forearm on her knee, letting the ring catch the light by the front edge. Head turned across her lifted shoulder with magnetic eye contact. A large oblique window of sun across warm plaster, quiet negative space. Natural proportions, 75 mm. Trace the arm from her left shoulder across her body, resting that wrist over the far knee. Only this hand wears the ring.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "05",
+      "frame": "Palm line · One vertical photograph.",
+      "action": "An unexpected composition filling the frame with just her hazel-green gaze and the back of her horizontal left hand raised like a fan below her eyes, wrist entering from the RIGHT edge of the frame, index finger on top and fingertips pointing across the mouth toward the LEFT. The ring hand comes from the SAME side as in the source photo. The emerald ring, angled directly toward the lens, sits below the iris, resolutely sharp beside the eyes. Her lips are hidden by her hand. No other hand in this frame. 110 mm macro, faint window reflection along one flat facet and unretouched knuckle lines.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "06",
+      "frame": "Spine · One vertical photograph.",
+      "action": "An elegant rear three-quarter view from waist to crown. Matte brown silhouette of low chignon, one precisely outlined ear and an absolutely clean bright green jewel on her sunlit side. She glances down at her far shoulder, showing just the line of nose, lashes and cheek. A firm diagonal of ivory silk across her back, no hands. Let a long sculptural cast shadow fall onto the warm bone wall. 90 mm.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "07",
+      "frame": "Before the door opens · One vertical photograph.",
+      "action": "Candid medium close portrait captured as she checks the fit of the earring in her left ear. Just the left index fingertip delicately steadies the lower edge, earring already seated. The other fingers naturally curve toward her cheek, turning her ring into light. The opposite hand stays outside frame. She looks toward an imaginary mirror to frame right and almost smiles. Gentle flash, close natural contact, fingers separated from the face.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "08",
+      "frame": "Green hour · One vertical photograph.",
+      "action": "A severe geometric portrait with her face framed by an angular triangular shadow from a gobo. One pale eye, the lit ear, cheekbone and emerald cut through the light within the triangle, the other eye still legible in deep honey shadow. Head high, level stare into camera. Frame at sternum, hands out. Sun setting low from frame right, dark amber tones within the same studio. No visible props.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "09",
+      "frame": "Quiet weight · One vertical photograph.",
+      "action": "She rests her temple on her folded forearms on a bone-colored tabletop, face now horizontal. Her left hand lies on top with knuckles close to lens, ring and visible earring aligned horizontally along her face, nose and mouth clear. Wide awake eyes meet viewer with serene amusement. Intimate crop with one shoulder edge. 100 mm from table height, the softest reflected fill from below.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "10",
+      "frame": "A little vertigo · One vertical photograph.",
+      "action": "High angle shot looking down at the adult model standing beneath lens, shoulders turned diagonally, her head lifted to meet us. One hand at her opposite clavicle, elegantly relaxed. Bright sculptural folds of ivory. Earrings and ring make a triangle around her expression. Soft oval spot on the ivory floor behind her, clean shadow under chin. 80 mm from just above her forehead, not a wide-angle caricature.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "11",
+      "frame": "Light through the stone · One vertical photograph.",
+      "action": "Exquisite optical macro of just the near ear, earring, crescent of cheek, neat hairline swept toward the bun and a sliver of jaw. The jewel occupies a third of the frame height, exactly in proportion to this pierced ear. Tilted side view reveals setting depth and actual little prongs. Bright and deep green steps inside the emerald, individual small white diamonds and tiny blue dispersion in two facets. Skin and one fine wisp alongside. No hands.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "12",
+      "frame": "Pulse · One vertical photograph.",
+      "action": "A dynamic half-length fashion photograph caught in mid stride as she turns toward the light and her lips part with the beginning of an easy laugh. The arm on viewer RIGHT is bent, with the hand on her waist on the RIGHT of the frame and the green ring visible on its ring finger. The other hand is out of view. Her silk gown has exactly one wide gathered strip across the shoulder on the RIGHT side of the picture, a clean diagonal neckline across her chest and an entirely bare shoulder on the left of frame. Keep fabric off the bare shoulder. Her head nearly fills the upper half. Warm sunlit stone background and slight controlled movement at the bottom hem only. The face and white diamonds are razor sharp. Deft asymmetric 80mm portrait.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "13",
+      "frame": "Last word · One vertical photograph.",
+      "action": "Extreme close-up from the model’s lips to upper chest, tightly cropped above the lips so no eyes, nose or forehead are in the frame. The focus is on the same ring on the SAME hand and finger as in the master. A graceful wrist comes from the RIGHT edge and fingertips extend leftward to her clavicle. Turn the back of the hand to camera, ring facing us. Her hand touches the hollow of the throat. The same wide swath of unbroken ivory silk crosses her shoulder at viewer right just inside the corner, with no thin straps. Soft sun along her skin, gleaming lip balm just visible, precise gems, fingers and tiny skin creases. Photograph this as a tactile macro campaign detail, keep all anatomical relationships true.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "14",
+      "frame": "Double vision · One vertical photograph.",
+      "action": "A small vertical sliver of a plain upright mirror in the far left quarter shows only a single true reversed reflection of the back of the same low bun and the far earring. In the main picture she is turned away from the mirror toward viewer right in near-profile. The near eye looks at us. A minimal seam of pale light defines the mirror. Chest-up, arms out. Emphasize the matching pair without ever showing a second face.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "15",
+      "frame": "Gravity · One vertical photograph.",
+      "action": "Playful close three-quarter portrait. The model suddenly tips her head far sideways toward her raised bare shoulder and laughs, wrinkling her nose, eyes nearly closed and real teeth showing. The stud stays firm on the pierced lobe. Left hand lightly covers her opposite shoulder, jewel gleaming. Keep hair secure. Extreme tactile separation of bright diamonds from the white silk at the bottom. Bounce light.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "16",
+      "frame": "The edge · One vertical photograph.",
+      "action": "Portrait from just below eye level. She stands immediately behind the edge of a tall pale travertine slab. Her left hand extends around it at cheek height, the back of her ring finger parallel to its chalky plane. Her face emerges beside the slab, with one eye, lips, and one earring fully visible. The slab uses just the left third of the frame. Direct look. One large diagonal shadow links stone to jewelry. 100 mm.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "17",
+      "frame": "Into light · One vertical photograph.",
+      "action": "Poetic tight profile with a warm translucent ivory silk scrim very close to lens bisecting the left part, its texture softly out of focus. The visible earring, a fine lick of light on her temple and her downcast eye are perfectly clear on the right. A neck stretched into a graceful diagonal. No cloth touches her head, no hands. Backlight through the textile gives a soft glow beside razor cut diamonds.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "18",
+      "frame": "The ellipse · One vertical photograph.",
+      "action": "A sculptural portrait with her bare arm on the left of the frame raised in an arc high above her head, wrist relaxed and fingertips just visible at top, free arm lowered behind. Negative space cut out between her temple and the lifted arm. Both studs visible, brows lifted, chin forward. Shadow curved on background like an echo. Half length in her single wide panel of ivory silk draped over the shoulder on viewer right, while the raised shoulder on the left is completely bare. Bright reflected catchlight centered above each pupil, hard ivory sheen.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "19",
+      "frame": "Fingerprints · One vertical photograph.",
+      "action": "Intense close study of her ring on her left hand wrist entering from the right edge and fingers crossing leftward, loosely clasping the outside of her opposite upper arm, face out of focus just above with the same green earring catching light. The lower half is sculptural bare upper arm on the left of frame and wide gathered silk over the shoulder at viewer right. Ring is the visual center of gravity with believable little contact shadows, faint hair, platinum shine, emerald large enough to read the step cuts. Macro f/5.6. Quiet downward glance.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    },
+    {
+      "id": "20",
+      "frame": "Still here · One vertical photograph.",
+      "action": "A final seated, chest-up symmetrical portrait with the model looking straight at us, very small assured smile, dark brow and eyes sharp, both earrings catching different white pinpoints. A straight ivory plinth crosses the bottom fifth, the left hand hanging relaxed over the right edge of the plinth, wrist entering from the RIGHT edge of the photograph, fingers dropping down and left with emerald facing us. A narrow crescent of sun on the wall behind. One wide silk shoulder on the right of frame, bare shoulder at left. Clean full head silhouette with space above and reflected glow, unmistakable concluding image.",
+      "focus": "Check the ear, shoulder, hand side and scale of each visible stone."
+    }
+  ]
+}
