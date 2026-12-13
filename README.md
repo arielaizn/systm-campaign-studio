@@ -1,5 +1,45 @@
 # SYSTM Campaign Studio
 
+## Selected campaign work
+
+Independent AI-generated concepts for fictional brands. No affiliation or endorsement is implied.
+
+שלושה קמפיינים למותגים דמיוניים. כל התמונות נוצרו בבינה מלאכותית בהשראת רפרנסים של יעל שלביה, ואינן מעידות על שיתוף פעולה מסחרי איתה. לחצו על תמונה להגדלה.
+
+### LUNEOR  ·  Emerald & diamond  /  ברקת ויהלומים
+
+<p align="center" dir="ltr">
+  <a href="docs/campaigns/luneor-05.jpg"><img src="docs/campaigns/luneor-05.jpg" width="32%" alt="Emerald ring held just below the eyes in a close portrait"></a>
+  <a href="docs/campaigns/luneor-11.jpg"><img src="docs/campaigns/luneor-11.jpg" width="32%" alt="Macro of a rectangular green emerald framed by white diamonds"></a>
+  <a href="docs/campaigns/luneor-08.jpg"><img src="docs/campaigns/luneor-08.jpg" width="32%" alt="Matching ring and earrings in a shaft of amber light"></a>
+</p>
+
+התנועה של היד מעבירה את המבט מהטבעת אל העין. בתקריב אפשר לראות את מדרגות החיתוך של הברקת ואת הילת היהלומים.
+
+### ORVANE  ·  Eau de parfum  /  בושם
+
+<p align="center" dir="ltr">
+  <a href="docs/campaigns/orvane-02.jpg"><img src="docs/campaigns/orvane-02.jpg" width="32%" alt="Black-and-white portrait with a square perfume bottle and a sequined dress"></a>
+  <a href="docs/campaigns/orvane-05.jpg"><img src="docs/campaigns/orvane-05.jpg" width="32%" alt="One eye behind an amber fragrance bottle with a black spherical cap"></a>
+  <a href="docs/campaigns/orvane-10.jpg"><img src="docs/campaigns/orvane-10.jpg" width="32%" alt="A resting portrait and a perfume bottle reflected in black lacquer"></a>
+</p>
+
+הבקבוק עובר מגובה הכתף אל מול העין, ובצילום האחרון הוא משתקף על השולחן. אותה שמלה כסופה מחברת בין שחור־לבן לצבע.
+
+### VESSA  ·  Cream blush  /  סומק קרמי
+
+<p align="center" dir="ltr">
+  <a href="docs/campaigns/vessa-06.jpg"><img src="docs/campaigns/vessa-06.jpg" width="32%" alt="Rose cream blush swept across a cheek in close detail"></a>
+  <a href="docs/campaigns/vessa-08.jpg"><img src="docs/campaigns/vessa-08.jpg" width="32%" alt="A smiling portrait with the pink cream stick held toward the lens"></a>
+  <a href="docs/campaigns/vessa-07.jpg"><img src="docs/campaigns/vessa-07.jpg" width="32%" alt="A bright portrait with an apricot poodle and the same rose blush"></a>
+</p>
+
+שלושה מרחקים מאותו גוון ורוד. מריחה על העור, המוצר מול העדשה ורגע של צחוק עם גור פודל.
+
+---
+
+## מה בחבילה
+
 תשעה סקילים ליצירת קמפיין מצולם מתוך רפרנסים, עם תכנון של סדרה שלמה, בקרת רציפות, בחירה חזותית ומסירת הקבצים. החבילה כוללת שלוש תכניות בנות 20 פריימים, כלי הפקה ל־Google AI Studio ומסלול עבודה ל־Antigravity CLI.
 
 **כלל ההפקה** הוא לשמור על אותה דוגמנית, תסרוקת, גוון עור, איפור, לבוש, מניקור, אביזרים ומוצר בתוך הסדרה כולה. לכל סדרה תמונת בסיס נפרדת. גיוון נוצר באמצעות מרחק, זווית, מחווה, אור והבעה.
